@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		8410A4642FC4DFF700B68DCC /* SmartSpectra in Frameworks */ = {isa = PBXBuildFile; productRef = 8410A4632FC4DFF700B68DCC /* SmartSpectra */; };
+		8410A4672FC4E06300B68DCC /* FirebaseAILogic in Frameworks */ = {isa = PBXBuildFile; productRef = 8410A4662FC4E06300B68DCC /* FirebaseAILogic */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		84109B5B2FC388D200B68DCC /* VitalEdge2.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VitalEdge2.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
@@ -23,6 +28,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				8410A4672FC4E06300B68DCC /* FirebaseAILogic in Frameworks */,
+				8410A4642FC4DFF700B68DCC /* SmartSpectra in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -65,6 +72,8 @@
 			);
 			name = VitalEdge2;
 			packageProductDependencies = (
+				8410A4632FC4DFF700B68DCC /* SmartSpectra */,
+				8410A4662FC4E06300B68DCC /* FirebaseAILogic */,
 			);
 			productName = VitalEdge2;
 			productReference = 84109B5B2FC388D200B68DCC /* VitalEdge2.app */;
@@ -94,6 +103,10 @@
 			);
 			mainGroup = 84109B522FC388D200B68DCC;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8410A4622FC4DFF700B68DCC /* XCRemoteSwiftPackageReference "SmartSpectra-Swift" */,
+				8410A4652FC4E06300B68DCC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 84109B5C2FC388D200B68DCC /* Products */;
 			projectDirPath = "";
@@ -249,10 +262,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VitalEdge2/VitalEdge2.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XUZ6V7P5WX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "VitalEdge measures your vitals using the front camera.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "VitalEdge reads your sleep, heart rate variability, resting heart rate, and workouts to personalize your daily readiness score.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "VitalEdge can save your scan's heart rate and breathing rate to Apple Health.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -280,10 +300,17 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = VitalEdge2/VitalEdge2.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = XUZ6V7P5WX;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "";
+				INFOPLIST_KEY_LSApplicationCategoryType = "";
+				INFOPLIST_KEY_NSCameraUsageDescription = "VitalEdge measures your vitals using the front camera.";
+				INFOPLIST_KEY_NSHealthShareUsageDescription = "VitalEdge reads your sleep, heart rate variability, resting heart rate, and workouts to personalize your daily readiness score.";
+				INFOPLIST_KEY_NSHealthUpdateUsageDescription = "VitalEdge can save your scan's heart rate and breathing rate to Apple Health.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -328,6 +355,38 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8410A4622FC4DFF700B68DCC /* XCRemoteSwiftPackageReference "SmartSpectra-Swift" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Presage-Security/SmartSpectra-Swift/";
+			requirement = {
+				branch = main;
+				kind = branch;
+			};
+		};
+		8410A4652FC4E06300B68DCC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8410A4632FC4DFF700B68DCC /* SmartSpectra */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8410A4622FC4DFF700B68DCC /* XCRemoteSwiftPackageReference "SmartSpectra-Swift" */;
+			productName = SmartSpectra;
+		};
+		8410A4662FC4E06300B68DCC /* FirebaseAILogic */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8410A4652FC4E06300B68DCC /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAILogic;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 84109B532FC388D200B68DCC /* Project object */;
 }

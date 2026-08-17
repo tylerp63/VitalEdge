@@ -1,0 +1,13 @@
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# SPM local caches
+.build/
+
+# Service configs with API keys — supply your own copies locally.
+VitalEdge2/GoogleService-Info.plist
+VitalEdge2/PresageService-Info.plist
